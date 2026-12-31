@@ -1,0 +1,30 @@
+{
+  "hash": "44040586ea791c65c1232eca508f02d4667132ff9027512e5c917c2a100329e7",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 578
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert summarizing the answers based on the provided contents."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the context as a sequence of references with a reference id in the \nformat of a leading [x], please answer the following question using English:\n\nHow does Ask.py work?\n\nIn the answer, use format [1], [2], ..., [n] in line where the reference is used. \nFor example, \"According to the research from Google[3], ...\".\n\nPlease create the answer strictly related to the context. If the context has no\ninformation about the query, please write \"No related information found in the context.\"\nusing English.\n\n\n\nHere is the context:\n[1] Ask.py is a Python program designed to implement a search-extract-summarize flow, similar to AI search engines like Perplexity. It can be run through a command line interface or a Gradio user interface and allows for flexibility in controlling output and search behaviors. When a query is executed, Ask.py searches Google for the top 10 web pages related to the query, crawls and scrapes their content, breaks the scraped text into chunks, and saves them in a vector database. It then conducts vector search to identify matched text chunks and can optionally integrate full-text search results before sending selected chunks to a language model for an answer.\n[2] The program can produce a simple answer or extract structured data. It supports options such as date restrictions, target websites, output language, and output length. Users may provide a URL list instead of performing a web search, and local files can also be processed. The final answer is returned with references to the sources used.\n\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": null,
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T15:09:40.678Z",
+    "requestId": "req_196ca98b6d8249f6bbb6c18b6860827f",
+    "text": "Ask.py is a Python program that implements a search-extract-summarize flow, similar to AI search engines like Perplexity. It operates through both a command line interface and a Gradio user interface, providing flexibility in controlling the output and search behaviors. When a query is executed, Ask.py searches Google for the top 10 web pages related to the query, crawls and scrapes their content, and breaks the scraped text into chunks, which are stored in a vector database. It then conducts a vector search to identify matching text chunks and may integrate full-text search results before sending these selected chunks to a language model for generating answers[1]. Additionally, the program can yield a simple answer or extract structured data and supports various options like date restrictions, target websites, output language, and output length. Users also have the option to provide a URL list instead of conducting a web search and can process local files. The final answer comes with references to the sources utilized[2].",
+    "toolCalls": []
+  }
+}

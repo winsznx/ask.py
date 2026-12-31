@@ -1,0 +1,60 @@
+{
+  "hash": "e618d4feccec8fd29f24d1ec9594110ab8d83b2d701e6d5c7cb4b2ee6009a605",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about LLM Gen-AI Startups, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nHumanloop is an LLM evaluation platform for enterprises. Teams at Gusto, Vanta, and Duolingo use it to ship reliable AI products, with prompt management, evaluation, and observability. Truewind provides AI-powered bookkeeping and finance software for startups; it uses GPT-3 and business context from founders to make accounting easier and more accurate. Shepherd is a learning assistant for schools that combines AI-enabled self-study, affordable tutoring, peer collaboration, and analytics. Remy helps engineering teams discover upcoming work, triage it automatically, and speed up design reviews. These companies were listed among generative AI startups.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T15:09:47.242Z",
+    "requestId": "req_7b0cf3a25da14188942e37b341aed1fa",
+    "text": "{\"items\":[{\"name\":\"Humanloop\",\"description\":\"An LLM evaluation platform for enterprises that helps teams ship reliable AI products with prompt management, evaluation, and observability.\"},{\"name\":\"Truewind\",\"description\":\"Provides AI-powered bookkeeping and finance software for startups, using GPT-3 and business context from founders to simplify accounting.\"},{\"name\":\"Shepherd\",\"description\":\"A learning assistant for schools that combines AI-enabled self-study, affordable tutoring, peer collaboration, and analytics.\"},{\"name\":\"Remy\",\"description\":\"Helps engineering teams discover upcoming work, triage it automatically, and speed up design reviews.\"}]}",
+    "toolCalls": []
+  }
+}

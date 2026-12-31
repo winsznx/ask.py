@@ -1,0 +1,60 @@
+{
+  "hash": "af58e9d427d5801eaf85aeda83b138c6904ac80e6c79995c323108f649451b3a",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about Find companies and their descriptions, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nA short business directory profiles two organizations. Blue Cedar Analytics develops reporting software that helps regional retailers compare weekly sales across stores; its office is in Madison and it employs twelve people. Lantern Learning makes online science lessons for middle-school classrooms, including experiments that use inexpensive household materials. The directory says Lantern's courses are used by 30 schools in three states. A separate note mentions that both organizations will attend the Midwest Education and Commerce Expo on October 14. The listing provides no revenue figures or founding dates, but it clearly describes each organization's product and intended users.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T15:09:54.405Z",
+    "requestId": "req_cb2d03445fe840bc8496c1ca0f009887",
+    "text": "{\"items\":[{\"name\":\"Blue Cedar Analytics\",\"description\":\"Develops reporting software that helps regional retailers compare weekly sales across stores; its office is in Madison and it employs twelve people.\"},{\"name\":\"Lantern Learning\",\"description\":\"Makes online science lessons for middle-school classrooms, including experiments that use inexpensive household materials. Its courses are used by 30 schools in three states.\"}]}",
+    "toolCalls": []
+  }
+}

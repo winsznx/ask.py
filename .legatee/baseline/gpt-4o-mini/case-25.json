@@ -1,0 +1,60 @@
+{
+  "hash": "516ff1c01bde6285c2853c6a0c6e4d966288605f21ffb92769368ce85122a6d7",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about startup names and descriptions, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\n\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T15:09:55.045Z",
+    "requestId": "req_0dc5779be09443ee9a993fd22de72b74",
+    "text": "{\"items\":[{\"name\":\"Company A\",\"description\":\"A tech startup focused on AI solutions.\"},{\"name\":\"Company B\",\"description\":\"An e-commerce platform specializing in handmade products.\"},{\"name\":\"Company C\",\"description\":\"A healthcare startup developing telemedicine applications.\"}]}",
+    "toolCalls": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "hash": "a18676927430840507024959418d31a685ea7bf1ed86c50bdd0430501e5da013",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about startups making finance software, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nA roundup of generative AI startups included Humanloop, a platform for prompt management, evaluation, and observability used by teams at Gusto, Vanta, and Duolingo. It also profiled Truewind, which offers AI-powered bookkeeping and finance software for startups. Truewind uses GPT-3 and founder-provided business context to help make accounting easier and more accurate. Other companies in the roundup included Shepherd, a student learning assistant, and Remy, which helps engineering organizations triage work and conduct design reviews. The article grouped these businesses under generative AI and emphasized how they apply language models to practical workflows.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T15:09:53.139Z",
+    "requestId": "req_191db38a7797458fa0e47905093afcdc",
+    "text": "{\"items\":[{\"name\":\"Truewind\",\"description\":\"Offers AI-powered bookkeeping and finance software for startups, utilizing GPT-3 and founder-provided business context to facilitate easier and more accurate accounting.\"}]}",
+    "toolCalls": []
+  }
+}

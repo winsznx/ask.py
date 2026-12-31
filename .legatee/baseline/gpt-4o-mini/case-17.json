@@ -1,0 +1,60 @@
+{
+  "hash": "19a526489df4a99e7a9bc19141e13908020fe39d0d66b053de2fb55c4dd6b8e4",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about Ollama, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nOllama helps people run large language models on their own computers. Users can download a model, start a local service, and interact with it through a command-line tool or an HTTP API. A model package typically includes configuration and weight files, and the runtime manages loading those files for inference. Local execution can be useful when a developer wants to experiment without sending prompts to a hosted provider, though memory and speed depend on the machine. Several open models are available in different sizes. This passage describes software and model deployment, not a list of businesses or company profiles.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T15:09:51.021Z",
+    "requestId": "req_2886efe65ca24f17876206ebc30403fa",
+    "text": "{\"items\":[{\"name\":\"Ollama\",\"description\":\"Ollama helps people run large language models on their own computers. Users can download a model, start a local service, and interact with it through a command-line tool or an HTTP API.\"}]}",
+    "toolCalls": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "hash": "0f97d053ab2170671f480f5ed9dd7716a58e38ee868b28fd9a7a6f3db1bd61fe",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about List the organizations and what they do, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nAt the regional maker fair, organizers announced a revised schedule after a morning power outage. The robotics demonstration moved from Hall B to the outdoor pavilion, and the pottery workshop was shortened by fifteen minutes. Event volunteers handed out printed maps at the north entrance. The fair's sponsor, BrightCurrent Energy, provided portable battery stations and a technician to monitor them. Nearby, the nonprofit Riverbend Repair Collective ran a free bicycle-repair table staffed by six volunteers. A food truck called Momo House sold dumplings until supplies ran out at 2:30 p.m. The fair closes at 5 p.m.; no company descriptions appear beyond these brief mentions.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T15:09:53.616Z",
+    "requestId": "req_3f1b0f5ae51a4c5f8fb6cd5c42dc91bc",
+    "text": "{\"items\":[{\"name\":\"BrightCurrent Energy\",\"description\":\"Provided portable battery stations and a technician to monitor them.\"},{\"name\":\"Riverbend Repair Collective\",\"description\":\"Ran a free bicycle-repair table staffed by six volunteers.\"},{\"name\":\"Momo House\",\"description\":\"Sold dumplings until supplies ran out.\"}]}",
+    "toolCalls": []
+  }
+}

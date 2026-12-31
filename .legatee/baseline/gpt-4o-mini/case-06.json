@@ -1,0 +1,30 @@
+{
+  "hash": "97afb78676861a61ebd6873222c020eff32a95b6fe55e1c5a7cabefebcc6835d",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 578
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert summarizing the answers based on the provided contents."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the context as a sequence of references with a reference id in the \nformat of a leading [x], please answer the following question using Spanish:\n\n¿Qué pasos sigue Ask.py para responder una pregunta?\n\nIn the answer, use format [1], [2], ..., [n] in line where the reference is used. \nFor example, \"According to the research from Google[3], ...\".\n\nPlease create the answer strictly related to the context. If the context has no\ninformation about the query, please write \"No related information found in the context.\"\nusing Spanish.\n\nPlease provide the answer in 60 words.\n\nHere is the context:\n[1] Ask.py sigue un flujo de búsqueda, extracción y resumen. Primero busca páginas web relacionadas con la consulta o usa las URL proporcionadas por el usuario. Después descarga el contenido de esas páginas y lo divide en fragmentos de texto. Los fragmentos se guardan en una base de datos vectorial para que la consulta pueda recuperar partes relevantes del material recopilado.\n[2] El sistema puede combinar búsqueda vectorial con búsqueda de texto completo para encontrar fragmentos coincidentes. Luego envía esos fragmentos a un modelo de lenguaje junto con la pregunta. El modelo redacta una respuesta basada en el contexto disponible y el programa presenta referencias a las fuentes. También es posible procesar archivos locales en lugar de páginas web.\n\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": null,
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T15:09:40.679Z",
+    "requestId": "req_61a3a9274ea0449093ad00d96ed0e88d",
+    "text": "Ask.py sigue varios pasos para responder una pregunta. Primero, busca y descarga contenido relevante de páginas web o URLs dadas por el usuario[1]. Luego, divide el contenido en fragmentos y los almacena en una base de datos vectorial[1]. Después, utiliza búsqueda vectorial y texto completo para encontrar fragmentos coincidentes, enviándolos a un modelo de lenguaje que redacta la respuesta[2].",
+    "toolCalls": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "hash": "0c4fea04e3bc9a8504553a77b869848f087baf313ed15ccb75247f449ce634ef",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 578
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert summarizing the answers based on the provided contents."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the context as a sequence of references with a reference id in the \nformat of a leading [x], please answer the following question using English:\n\nOpenAI Swarm Framework\n\nIn the answer, use format [1], [2], ..., [n] in line where the reference is used. \nFor example, \"According to the research from Google[3], ...\".\n\nPlease create the answer strictly related to the context. If the context has no\ninformation about the query, please write \"No related information found in the context.\"\nusing English.\n\nPlease provide the answer in 75 words.\n\nHere is the context:\n[1] OpenAI Swarm is an experimental framework for exploring multi-agent orchestration. It represents agents with instructions and functions, and supports handing control from one agent to another when a task calls for a different role. This can help developers model workflows in which one agent handles intake and another specializes in a particular operation. Swarm emphasizes lightweight coordination and educational exploration of agent handoffs rather than providing a complete managed production platform.\n[2] A multi-agent workflow can divide a complex request into smaller responsibilities, coordinate which agent responds next, and pass conversation state between steps. Developers can adapt agent instructions and functions to the needs of an application. Swarm is intended to help people understand these patterns; production use requires additional engineering for reliability, monitoring, and safety.\n\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": null,
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T15:09:40.679Z",
+    "requestId": "req_eb9d7b2d96d74fd2a6a7b33c57f45118",
+    "text": "The OpenAI Swarm Framework is designed for multi-agent orchestration, allowing developers to represent agents with specific instructions and functions for effective task management. By enabling control transfers between agents, it helps model workflows with distinct roles, such as intake and operations[1]. The framework supports dividing complex tasks into manageable parts and facilitates state passing among agents, promoting educational exploration of agent interactions, although full production use necessitates further engineering for reliability and safety[2].",
+    "toolCalls": []
+  }
+}
