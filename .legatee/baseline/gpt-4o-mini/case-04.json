@@ -1,0 +1,30 @@
+{
+  "hash": "10bd9a4d78609e7b60f8031f55bfa631ec79782a5f29bfe9a7792bb23fa944d2",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 578
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert summarizing the answers based on the provided contents."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the context as a sequence of references with a reference id in the \nformat of a leading [x], please answer the following question using Spanish:\n\nWhat are the main advantages and risks of running a large language model locally, and how should a small nonprofit decide whether local inference is worth the operational effort compared with a hosted API?\n\nIn the answer, use format [1], [2], ..., [n] in line where the reference is used. \nFor example, \"According to the research from Google[3], ...\".\n\nPlease create the answer strictly related to the context. If the context has no\ninformation about the query, please write \"No related information found in the context.\"\nusing Spanish.\n\nPlease provide the answer in 120 words.\n\nHere is the context:\n[1] Local inference keeps prompts and generated text on hardware controlled by the organization, which can help with privacy and offline use. It may also avoid per-request hosted API charges after suitable hardware is purchased. However, a capable GPU and enough memory can be expensive, and staff must maintain model files, updates, monitoring, and backups. Smaller local models may be less capable than hosted models on difficult tasks. A nonprofit should estimate request volume, privacy requirements, electricity and hardware costs, and the value of staff time. A pilot using representative tasks can compare answer quality and total cost before a broader deployment.\n\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": null,
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:26.103Z",
+    "requestId": "req_ab6855d17a224f818d53b2a95330082d",
+    "text": "Ejecutar un modelo de lenguaje grande localmente tiene ventajas y riesgos. Las principales ventajas son la privacidad, ya que se mantienen los prompts y el texto generado en hardware controlado por la organización[1]. También puede evitar los costos por solicitud de una API alojada después de adquirir el hardware necesario. Sin embargo, los riesgos incluyen altos costos iniciales para GPU y memoria, y la necesidad de mantenimiento del personal para archivos de modelos, actualizaciones y copias de seguridad, lo que puede ser costoso en términos de tiempo[1]. Una pequeña organización sin fines de lucro debe considerar el volumen de solicitudes, requisitos de privacidad, costos de electricidad y hardware, y realizar un piloto para comparar costos y calidad[1].",
+    "toolCalls": []
+  }
+}

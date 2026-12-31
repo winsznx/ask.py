@@ -1,0 +1,60 @@
+{
+  "hash": "f7ae3083cb8c4ed60898d64bdd88ada50a27ebf9b43c21ebb2e98bdcdae7a3fc",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about Which generative AI companies are named and what do they offer?, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nA recent startup directory includes brief profiles of companies building generative AI tools. Ribbon Health uses language models to help health systems organize patient information and draft administrative communications. Arcwise makes a spreadsheet assistant that explains formulas and helps users analyze tables through natural-language instructions. Tome offers software for creating presentations from prompts and reference materials. The directory says Arcwise integrates with popular spreadsheet products, while Tome supports collaborative editing. Ribbon Health emphasizes administrative workflows rather than autonomous clinical decisions. The profiles do not provide comparable customer counts, revenue, or independent accuracy results. They illustrate three different product areas: healthcare administration, spreadsheet analysis, and presentation creation.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:43.235Z",
+    "requestId": "req_703b3e8de715492ba03ec14a0b7eec83",
+    "text": "{\"items\":[{\"name\":\"Ribbon Health\",\"description\":\"Uses language models to help health systems organize patient information and draft administrative communications.\"},{\"name\":\"Arcwise\",\"description\":\"Makes a spreadsheet assistant that explains formulas and helps users analyze tables through natural-language instructions.\"},{\"name\":\"Tome\",\"description\":\"Offers software for creating presentations from prompts and reference materials.\"}]}",
+    "toolCalls": []
+  }
+}

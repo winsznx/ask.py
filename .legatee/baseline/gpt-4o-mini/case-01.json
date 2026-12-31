@@ -1,0 +1,30 @@
+{
+  "hash": "6f90066200f9f47e1fdf118847e3c87565f0e9dc47dadbecd2fd0825019984c0",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 578
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert summarizing the answers based on the provided contents."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the context as a sequence of references with a reference id in the \nformat of a leading [x], please answer the following question using English:\n\nHow does Ask.py work?\n\nIn the answer, use format [1], [2], ..., [n] in line where the reference is used. \nFor example, \"According to the research from Google[3], ...\".\n\nPlease create the answer strictly related to the context. If the context has no\ninformation about the query, please write \"No related information found in the context.\"\nusing English.\n\n\n\nHere is the context:\n[1] Ask.py is a Python program that implements a search-extract-summarize workflow. It can run from a command line or a Gradio user interface. For a query, it searches Google for web pages, scrapes their content, divides the text into chunks, and stores those chunks in a vector database. It retrieves relevant chunks using vector search and optionally full-text search, then sends the selected context to a language model. The final answer is displayed with references to the source pages.\n\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": null,
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:26.103Z",
+    "requestId": "req_d4f775b802a04f2388b7e0e99ec3ff6b",
+    "text": "Ask.py is a Python program that implements a search-extract-summarize workflow. It operates through a command line or a Gradio user interface. When a query is initiated, it searches Google for relevant web pages, scrapes their content, and divides the text into manageable chunks. These chunks are stored in a vector database. To retrieve relevant information, Ask.py uses vector search and can also perform full-text search. The relevant context is then sent to a language model to formulate a final answer, which is presented along with references to the original source pages [1].",
+    "toolCalls": []
+  }
+}

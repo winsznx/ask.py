@@ -1,0 +1,60 @@
+{
+  "hash": "7781661aba4f5ace40806046cfa408823fce2fe75218e840c39b928b8c066de8",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about generative AI healthcare startups, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nSeveral companies are applying generative AI to healthcare. Abridge develops technology that helps clinicians create documentation from medical conversations, aiming to reduce time spent on note taking. Hippocratic AI focuses on generative AI agents for healthcare-related tasks and has discussed patient-facing applications. Nabla offers an AI assistant that can help clinicians draft medical notes during visits. These products address workflow and communication challenges, but their use requires attention to clinical safety, privacy, and regulatory requirements. Hospitals and care providers generally need to validate any system before relying on its output. The examples show different approaches, from ambient documentation to conversational agents, and the descriptions do not establish that the tools replace clinicians or make independent diagnoses.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:40.108Z",
+    "requestId": "req_d7ba66cb66554b0d8a3fda633f0280d0",
+    "text": "{\"items\":[{\"name\":\"Abridge\",\"description\":\"Develops technology that helps clinicians create documentation from medical conversations, aiming to reduce time spent on note taking.\"},{\"name\":\"Hippocratic AI\",\"description\":\"Focuses on generative AI agents for healthcare-related tasks and has discussed patient-facing applications.\"},{\"name\":\"Nabla\",\"description\":\"Offers an AI assistant that can help clinicians draft medical notes during visits.\"}]}",
+    "toolCalls": []
+  }
+}

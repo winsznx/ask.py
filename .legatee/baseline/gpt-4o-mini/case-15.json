@@ -1,0 +1,60 @@
+{
+  "hash": "55fa35e50527102f9ce44c5ef2e6d8f2a74327a2281200bc4b1dd64441153dff",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about OpenAI Swarm Framework, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nOpenAI Swarm is an experimental framework for creating and coordinating systems with multiple AI agents. Agents can specialize in different roles, hand tasks to one another, and work together on complex jobs. The framework is intended as an educational resource for exploring orchestration rather than as a production-ready product. The OpenAI Cookbook includes an example called orchestrating_agents, and community discussions describe agent handoffs and possible use cases. A team might use specialized agents to handle customer questions, route requests, or synthesize research. Swarm emphasizes coordination across agents, while a conventional single-model interaction usually handles one conversation at a time. Developers need programming experience to adapt the framework and connect it to back-end applications.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:37.907Z",
+    "requestId": "req_a0d3433f4b7340a49b4cd3c59c8573c9",
+    "text": "{\"items\":[{\"name\":\"OpenAI Swarm Framework\",\"description\":\"An experimental framework for creating and coordinating systems with multiple AI agents, allowing agents to specialize in different roles and work together on complex jobs.\"},{\"name\":\"Orchestrating Agents Example\",\"description\":\"An example included in the OpenAI Cookbook demonstrating how to orchestrate multiple AI agents.\"},{\"name\":\"Specialized Agents\",\"description\":\"Agents that are used to handle specific tasks such as customer questions, routing requests, or synthesizing research.\"},{\"name\":\"Coordination Across Agents\",\"description\":\"Emphasizes the collaboration and coordination between multiple agents, contrasting with conventional single-model interactions that handle one conversation at a time.\"},{\"name\":\"Programming Experience Requirement\",\"description\":\"Developers need programming experience to adapt the framework and integrate it with back-end applications.\"}]}",
+    "toolCalls": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "hash": "674b15fee662da4f2599f7bdf68c296fa6252037ed2c9f28a1a093a6e7932aa4",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about agentic RAG, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nRetrieval-augmented generation combines document retrieval with language model generation. A system searches a collection for relevant passages and provides those passages as context to a model. Agentic RAG adds agents that can plan retrieval steps, compare documents, delegate subtasks, or use tools such as calculators. This can help with complex questions that require synthesis across several sources or analysis of large collections. A basic implementation may index documents, retrieve a small set of chunks, and cite sources in its answer. Teams must still evaluate retrieval quality, protect private data, and check generated claims. The document describes a technical approach and its potential benefits; it does not identify any named companies or products.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:38.910Z",
+    "requestId": "req_df853cb90f7c46d8a64f2c013b211893",
+    "text": "{\"items\":[{\"name\":\"Agentic RAG\",\"description\":\"A system that enhances retrieval-augmented generation by incorporating agents capable of planning retrieval steps, comparing documents, delegating subtasks, or using external tools like calculators.\"}]}",
+    "toolCalls": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "hash": "118282c992abc8eb0f25df1e9c2764b2fb8a172389a7281000093a7db9a7bdcd",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about Find any companies or products in this passage, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nA community garden on West Elm Street opened its spring season on Saturday. Volunteers repaired two raised beds, planted spinach and peas, and replaced a broken hose connector. The garden has twelve plots, each assigned to a household for the year, and a shared herb section near the entrance. Coordinator Lena Ortiz said watering hours are posted on the tool shed. A compost workshop is planned for May 12 at 10 a.m.; attendees should bring gloves and a small container. The group collects donations for soil and seeds through its neighborhood association. Organizers thanked the nearby library for lending folding tables. The announcement focuses on gardening activities and contains no mention of businesses, startups, software, or artificial intelligence.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:43.012Z",
+    "requestId": "req_72b981c3110b42ce9fb0cf30e8e541ba",
+    "text": "{\"items\":[]}",
+    "toolCalls": []
+  }
+}

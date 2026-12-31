@@ -1,0 +1,60 @@
+{
+  "hash": "b7fd701b985ccd7f0607774cfba034c43439cc100610f73db13b2ef89ea9af78",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about LLM Gen-AI Startups, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nHumanloop provides an evaluation platform for enterprise AI teams. Customers including Gusto, Vanta, and Duolingo use its tools for prompt management, evaluation, and observability. Truewind builds AI-powered bookkeeping and finance software for startups, using GPT-3 to capture business context from founders. Shepherd offers a learning assistant for schools, combining self-study, tutoring, peer collaboration, and analytics. Remy helps engineering teams discover upcoming work, triage issues, and speed up design reviews. Hyperbound creates simulated AI sales roleplay, turning ideal-customer descriptions into interactive AI buyers. These companies illustrate several commercial uses for generative AI: enterprise software quality, accounting, education, engineering workflows, and sales training.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:34.291Z",
+    "requestId": "req_dcce6175c0da484b89d74b0adf58ca8f",
+    "text": "{\"items\":[{\"name\":\"Humanloop\",\"description\":\"Provides an evaluation platform for enterprise AI teams. Customers including Gusto, Vanta, and Duolingo use its tools for prompt management, evaluation, and observability.\"},{\"name\":\"Truewind\",\"description\":\"Builds AI-powered bookkeeping and finance software for startups, using GPT-3 to capture business context from founders.\"},{\"name\":\"Shepherd\",\"description\":\"Offers a learning assistant for schools, combining self-study, tutoring, peer collaboration, and analytics.\"},{\"name\":\"Remy\",\"description\":\"Helps engineering teams discover upcoming work, triage issues, and speed up design reviews.\"},{\"name\":\"Hyperbound\",\"description\":\"Creates simulated AI sales roleplay, turning ideal-customer descriptions into interactive AI buyers.\"}]}",
+    "toolCalls": []
+  }
+}

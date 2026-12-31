@@ -1,0 +1,30 @@
+{
+  "hash": "69477f3c0a92bd180d6551d968dc63e243a7aa78bcbd0e7742cdbe081d7d5389",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 578
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert summarizing the answers based on the provided contents."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the context as a sequence of references with a reference id in the \nformat of a leading [x], please answer the following question using English:\n\nOpenAI Swarm Framework\n\nIn the answer, use format [1], [2], ..., [n] in line where the reference is used. \nFor example, \"According to the research from Google[3], ...\".\n\nPlease create the answer strictly related to the context. If the context has no\ninformation about the query, please write \"No related information found in the context.\"\nusing English.\n\n\n\nHere is the context:\n[1] Swarm is an experimental framework for creating and coordinating systems of multiple AI agents. An agent can have a role and available functions, and a handoff can pass control to another agent when a task belongs elsewhere. The framework demonstrates orchestration patterns such as task delegation and coordinated work. It is primarily an educational resource for exploring multi-agent systems, not a production-ready application framework. Developers can use it to understand how specialized agents may collaborate on tasks, while considering the extra complexity of managing their interactions.\n\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": null,
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:26.103Z",
+    "requestId": "req_538828e77eb84dd3b51f2943af188589",
+    "text": "The OpenAI Swarm Framework is an experimental system designed for creating and coordinating multiple AI agents. This framework allows an agent to assume specific roles and utilize available functions, facilitating handoffs of control between agents when tasks need to be reassigned. It showcases orchestration patterns like task delegation and coordinated work, mainly serving as an educational resource to explore multi-agent systems. It is not intended for production use, but instead helps developers comprehend the intricacies of specialized agents working collaboratively while managing their interactions[1].",
+    "toolCalls": []
+  }
+}

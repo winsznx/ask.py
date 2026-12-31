@@ -1,0 +1,60 @@
+{
+  "hash": "d2d402284a027f5e8453164b65dffc11bf92a90805b08bca7cffa7835e0358fb",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about companies developing generative AI products, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nAn industry report lists startups working in generative AI. ScribePilot creates a tool that turns recorded interviews into searchable transcripts and draft research summaries. Alloy Studio offers image-generation software for product design teams, with controls for brand colors and reusable style references. LegalDraft develops a document review assistant that highlights clauses for small law firms; its website says final decisions remain with attorneys. These firms sell software to different professional groups and describe their products as workflow aids. The report also notes that the market changes quickly, and some companies may revise their product names or features. It provides no independent performance testing. The entries are brief profiles drawn from company materials, rather than a ranking of the businesses.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:42.200Z",
+    "requestId": "req_93e6cbb1bf7f4e3eb231fef749a235b6",
+    "text": "{\"items\":[{\"name\":\"ScribePilot\",\"description\":\"Creates a tool that turns recorded interviews into searchable transcripts and draft research summaries.\"},{\"name\":\"Alloy Studio\",\"description\":\"Offers image-generation software for product design teams, with controls for brand colors and reusable style references.\"},{\"name\":\"LegalDraft\",\"description\":\"Develops a document review assistant that highlights clauses for small law firms; its website says final decisions remain with attorneys.\"}]}",
+    "toolCalls": []
+  }
+}

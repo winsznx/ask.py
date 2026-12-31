@@ -1,0 +1,60 @@
+{
+  "hash": "fd209f1eabc3505b929e755be1b272277f25a5bc57f07b1e7aac092b63e7161a",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about What are the main capabilities and benefits of Ask.py?, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nAsk.py supports a search-extract-summarize workflow. A user can search the web or provide a list of URLs, then the program scrapes page content. For answer generation, it chunks documents, stores embeddings in DuckDB, retrieves relevant chunks, and sends context to a language model. Hybrid search can combine vector retrieval with full-text search. The application also offers local-file processing through Docling and a Gradio interface, as well as a command-line mode. Settings include date restrictions, target sites, output language, output length, and the inference model. In extraction mode, a user supplies a Pydantic schema and the program returns structured records from each document. The repository describes these features as flexible ways to research and extract information.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:37.060Z",
+    "requestId": "req_9a157ada77b648d2908985fe0ee6e3cf",
+    "text": "{\"items\":[{\"name\":\"Search-Extract-Summarize Workflow\",\"description\":\"Supports a workflow where users can search the web or input URLs, followed by scraping the content from those pages.\"},{\"name\":\"Document Chunking and Storage\",\"description\":\"Chunks documents, stores embeddings in DuckDB, retrieves relevant chunks, and sends context to a language model for answer generation.\"},{\"name\":\"Hybrid Search\",\"description\":\"Combines vector retrieval with full-text search to improve search results.\"},{\"name\":\"Local-file Processing\",\"description\":\"Allows processing of local files through Docling and offers a Gradio interface.\"},{\"name\":\"Command-line Mode\",\"description\":\"Provides a command-line interface for user interaction with the application.\"},{\"name\":\"Customizable Settings\",\"description\":\"Includes settings for date restrictions, target sites, output language, output length, and the inference model.\"},{\"name\":\"Schema-based Extraction Mode\",\"description\":\"Users can supply a Pydantic schema, and the program returns structured records from each document.\"},{\"name\":\"Flexible Research and Extraction\",\"description\":\"Described as flexible ways to research and extract information from various documents.\"}]}",
+    "toolCalls": []
+  }
+}

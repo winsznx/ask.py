@@ -1,0 +1,60 @@
+{
+  "hash": "8fcb8c3e6e49d673c1d78161c5c598e41c8f76ac26b14ff1ade8b4998b2cc2fe",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about AI startups and their product focus, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nThe following is a long excerpt from a technology newsletter covering new software businesses. Mosaic Voice builds speech-to-text tools for call centers, including searchable transcripts and summaries. Quarry AI helps manufacturers inspect product images for visible defects on assembly lines. Fieldnote sells an assistant that organizes meeting notes and action items for consulting teams. Other sections describe a cloud hosting price change, a university robotics course, and new battery regulations. Mosaic Voice began as a four-person team in Denver, while Quarry AI runs pilot projects with two factories in Ohio. Fieldnote integrates with common calendar systems and allows users to export notes. The newsletter says all three companies are privately held and provides no verified revenue figures. Their offerings apply machine learning to customer service, manufacturing quality control, and office productivity.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:41.265Z",
+    "requestId": "req_71bbbe2b43ec4ab880d97b043ff92452",
+    "text": "{\"items\":[{\"name\":\"Mosaic Voice\",\"description\":\"Builds speech-to-text tools for call centers, including searchable transcripts and summaries.\"},{\"name\":\"Quarry AI\",\"description\":\"Helps manufacturers inspect product images for visible defects on assembly lines.\"},{\"name\":\"Fieldnote\",\"description\":\"Sells an assistant that organizes meeting notes and action items for consulting teams.\"}]}",
+    "toolCalls": []
+  }
+}

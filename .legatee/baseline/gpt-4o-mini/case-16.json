@@ -1,0 +1,60 @@
+{
+  "hash": "39bcc44df5b2a198abdcfc3fe18d8fde223e579b6dff087ee22e674513157fa4",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about Ollama, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nOllama is software that helps people run large language models locally. It provides a runtime for serving models on a user's own computer, which can make experimentation more accessible and reduce reliance on hosted services. Users can install different models and interact with them through a local interface or API. Running a model locally still depends on available memory, processor or graphics hardware, and the size of the selected model. Community discussions mention uses on personal computers and small development projects, along with questions about embeddings and integrations. The tool is popular with people who want to explore local AI, but setup and performance vary by machine. This document discusses software and capabilities, not a list of startup companies.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:38.850Z",
+    "requestId": "req_33888817a8174ab2b1910b35c52052e2",
+    "text": "{\"items\":[{\"name\":\"Ollama\",\"description\":\"Ollama is software that helps people run large language models locally. It provides a runtime for serving models on a user's own computer, making experimentation more accessible and reducing reliance on hosted services. Users can install different models and interact with them through a local interface or API.\"}]}",
+    "toolCalls": []
+  }
+}

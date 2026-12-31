@@ -1,0 +1,60 @@
+{
+  "hash": "3b8828454247057e7e5cbfed37ed0f964e22e471173bbf63133be49078890a40",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about LLM startups, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nA short product announcement says that PetalDesk has released a writing assistant for independent insurance brokers. The service drafts email replies from broker-provided notes and lets staff revise the text before sending. It can connect to a shared inbox and retains a history of approved templates. The announcement lists a monthly subscription price of $29 per user and says the product is currently available in the United States. PetalDesk has three employees, according to the founder's profile, and has not announced outside investment. The announcement does not specify which language model powers the assistant or whether the software is designed for other industries. The article contains a single named business and a description of its product.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:41.771Z",
+    "requestId": "req_69be5478e1104a4babbe4c2e2f53db47",
+    "text": "{\"items\":[{\"name\":\"PetalDesk\",\"description\":\"A writing assistant for independent insurance brokers that drafts email replies from broker-provided notes, allows staff to revise text before sending, connects to a shared inbox, and retains a history of approved templates. Available for a monthly subscription price of $29 per user in the United States.\"}]}",
+    "toolCalls": []
+  }
+}

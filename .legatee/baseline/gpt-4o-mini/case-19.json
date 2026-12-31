@@ -1,0 +1,60 @@
+{
+  "hash": "6311e8680aeeaaabbc6ed93fa40c522ad63df7d27df8b6ba4585039ad58ebee9",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about What companies are mentioned, and what does each one do?, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nAt a regional technology meetup, organizers introduced three small businesses. Cedar Maps makes digital trail guides for parks and provides offline maps for visitors. Northstar Robotics builds warehouse inspection robots that photograph shelves and report damaged equipment to facility managers. Lumen Ledger sells bookkeeping software to independent design studios, including invoice tracking and monthly expense summaries. The presenters described their products in short demonstrations and did not announce funding rounds or customer totals. A separate speaker discussed general trends in cloud computing but did not name a company. The meeting took place in Portland on April 18, and the organizers said recordings would be posted later. Each firm serves a different market, ranging from outdoor recreation to logistics and small-business finance.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:41.126Z",
+    "requestId": "req_f33530a334c5426683181d2bb8190945",
+    "text": "{\"items\":[{\"name\":\"Cedar Maps\",\"description\":\"Makes digital trail guides for parks and provides offline maps for visitors.\"},{\"name\":\"Northstar Robotics\",\"description\":\"Builds warehouse inspection robots that photograph shelves and report damaged equipment to facility managers.\"},{\"name\":\"Lumen Ledger\",\"description\":\"Sells bookkeeping software to independent design studios, including invoice tracking and monthly expense summaries.\"}]}",
+    "toolCalls": []
+  }
+}

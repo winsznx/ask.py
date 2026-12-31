@@ -1,0 +1,30 @@
+{
+  "hash": "5c2eee07c5c2873dfc35817f9b3fa06f67ea74db0caa76b341b1d30b9adc1ed9",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 578
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert summarizing the answers based on the provided contents."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the context as a sequence of references with a reference id in the \nformat of a leading [x], please answer the following question using English:\n\nWhy do we need agentic RAG even if we have ChatGPT?\n\nIn the answer, use format [1], [2], ..., [n] in line where the reference is used. \nFor example, \"According to the research from Google[3], ...\".\n\nPlease create the answer strictly related to the context. If the context has no\ninformation about the query, please write \"No related information found in the context.\"\nusing English.\n\nPlease provide the answer in 80 words.\n\nHere is the context:\n[1] Retrieval-augmented generation retrieves relevant material from a collection and gives that material to a language model alongside the user's question. This can help an answer reflect current or organization-specific documents rather than relying only on the model's training. Agentic RAG can add multiple specialized agents that coordinate retrieval, compare documents, and handle subtasks such as calculations. This is useful when a question requires synthesizing several data sources or when the evidence is too large to fit in a single prompt. A standard chat model remains useful for conversational tasks that do not require those steps.\n\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": null,
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T09:33:26.103Z",
+    "requestId": "req_0558e29d31fc48e5bd9ffd861262924b",
+    "text": "Agentic RAG is necessary even with ChatGPT because it enhances the model's ability to provide relevant and tailored responses by retrieving and integrating specialized information from various sources[1]. This is particularly important for complex queries that require synthesizing large amounts of data or when specific organizational documents must be considered. Additionally, agentic RAG employs multiple agents to manage subtasks, ensuring more accurate and efficient outcomes[1]. In contrast, ChatGPT is best suited for standard conversational interactions without such requirements.",
+    "toolCalls": []
+  }
+}

@@ -153,7 +153,7 @@ class Ask:
 
         self.default_inference_model = os.environ.get("DEFAULT_INFERENCE_MODEL")
         if self.default_inference_model is None:
-            self.default_inference_model = "gpt-4o-mini"
+            self.default_inference_model = "gpt-6-luna"
 
         self.embed_base_url = os.environ.get("EMBED_BASE_URL")
         if self.embed_base_url is None:
@@ -1094,7 +1094,7 @@ def search_extract_summarize(
     if final_inference_model_name is None:
         final_inference_model_name = os.environ.get("DEFAULT_INFERENCE_MODEL")
     if final_inference_model_name is None:
-        final_inference_model_name = "gpt-4o-mini"
+        final_inference_model_name = "gpt-6-luna"
 
     if output_mode == "extract":
         if not extract_schema_file:
