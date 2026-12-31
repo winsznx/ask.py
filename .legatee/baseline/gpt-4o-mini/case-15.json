@@ -1,0 +1,60 @@
+{
+  "hash": "f91a7638f0ff48746e6f06a2ced0aa4e26020b416d3119046f663169bfa05506",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about companies mentioned in this page, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nThe annual community technology showcase opened on Tuesday in Portland, Oregon. Organizers said that 42 small businesses and nonprofit groups had reserved booths, with doors opening to the public at 9 a.m. The main stage hosted short talks about recycling, neighborhood history, and accessible public transport. Local company Cedar & Finch displayed handmade furniture built from reclaimed timber and offered custom repairs. Its workshop employs eight people and has operated in the city since 2018. The event guide also listed Harborlight Maps, a three-person studio that makes tactile maps for museums and visitor centers. Admission was free, and the final presentation took place at 4 p.m.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T15:09:48.415Z",
+    "requestId": "req_9ab6d96f243c433a8eb5c1149496518a",
+    "text": "{\"items\":[{\"name\":\"Cedar & Finch\",\"description\":\"Local company that displays handmade furniture built from reclaimed timber and offers custom repairs.\"},{\"name\":\"Harborlight Maps\",\"description\":\"A three-person studio that makes tactile maps for museums and visitor centers.\"}]}",
+    "toolCalls": []
+  }
+}

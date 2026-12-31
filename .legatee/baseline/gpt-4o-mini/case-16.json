@@ -1,0 +1,60 @@
+{
+  "hash": "65a7fbf99f69c202db3278fe41574e28f37e3c421f56864c1d72f7d8627d9816",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about What does Ask.py do?, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nAsk.py is a Python program designed to implement a search-extract-summarize flow. A query can lead to web search, page scraping, and processing of the resulting text. In answer mode, the program chunks scraped text, stores chunks in a vector database, retrieves relevant passages, and asks a language model to produce an answer with references. In extraction mode, it sends the content and a supplied Pydantic schema to a language model and returns structured items. Ask.py can also process a specified list of URLs or local files. The program exposes command-line options and a Gradio interface, with settings for language, search scope, and model.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T15:09:49.361Z",
+    "requestId": "req_6b0ae1e1e0024298b0d10074c10dafa9",
+    "text": "{\"items\":[{\"name\":\"Ask.py\",\"description\":\"A Python program designed to implement a search-extract-summarize flow that can handle queries leading to web search, page scraping, and text processing.\"},{\"name\":\"Search-Extract-Summarize Flow\",\"description\":\"The main functionality of Ask.py, which combines searching, extracting information, and summarizing it.\"},{\"name\":\"Answer Mode\",\"description\":\"A feature of Ask.py where it chunks scraped text, stores chunks in a vector database, retrieves relevant passages, and generates answers with references using a language model.\"},{\"name\":\"Extraction Mode\",\"description\":\"In this mode, Ask.py sends content and a supplied Pydantic schema to a language model to return structured items.\"},{\"name\":\"Processing Capability\",\"description\":\"Ask.py can process specified lists of URLs or local files.\"},{\"name\":\"User Interface\",\"description\":\"The program includes command-line options and a Gradio interface for user interaction.\"},{\"name\":\"Custom Settings\",\"description\":\"Allows configuration of language, search scope, and model options.\"}]}",
+    "toolCalls": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "hash": "5f70f11779689fdae7e15eda299cdaf589c100016c17a5df7c4448ab0b0415fb",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 578
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert summarizing the answers based on the provided contents."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the context as a sequence of references with a reference id in the \nformat of a leading [x], please answer the following question using English:\n\nWhy do we need agentic RAG even if we have ChatGPT?\n\nIn the answer, use format [1], [2], ..., [n] in line where the reference is used. \nFor example, \"According to the research from Google[3], ...\".\n\nPlease create the answer strictly related to the context. If the context has no\ninformation about the query, please write \"No related information found in the context.\"\nusing English.\n\nPlease provide the answer in 100 words.\n\nHere is the context:\n[1] Retrieval-augmented generation (RAG) combines a language model with a retrieval system that searches an external collection of documents. This lets an application bring relevant information into a prompt instead of relying only on what the model learned during training. Agentic RAG uses multiple agents or steps to manage retrieval, compare documents, and perform task-specific operations. For complex questions, the system can break the work into subtasks and coordinate the results, rather than treating the full request as one simple completion.\n[2] ChatGPT is a general conversational model and can answer many questions directly. A RAG system can ground its answers in a selected private or current corpus, while an agentic workflow can delegate specialized tasks and synthesize results from multiple sources. These approaches are useful when an application needs traceable evidence, comparisons across a large collection, or repeatable handling of a multi-stage request.\n\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": null,
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T15:09:40.678Z",
+    "requestId": "req_a9fd1361765b4aa992c5c5cfec9d994e",
+    "text": "Agentic RAG complements ChatGPT by providing enhanced capabilities for handling complex queries. While ChatGPT can respond to many questions directly, it lacks the ability to aggregate information from external document collections as effectively as RAG systems do[1]. Agentic RAG breaks down intricate tasks into subtasks, allowing for improved coordination and synthesis of results from diverse sources[1][2]. This is particularly valuable for applications requiring traceability, comparisons, and multi-stage processes, which ChatGPT might not manage efficiently[2]. Thus, agentic RAG offers specialized advantages that augment the functionality of ChatGPT in specific contexts.",
+    "toolCalls": []
+  }
+}

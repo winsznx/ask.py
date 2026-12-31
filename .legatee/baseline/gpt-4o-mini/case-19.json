@@ -1,0 +1,60 @@
+{
+  "hash": "10ecb7609490653ef199821119ac09403d76e8cffb6894a4f7d69f132a96aa76",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about Which companies provide healthcare services?, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nThe following organizations appeared in a directory of young technology companies. Northstar Ledger builds invoicing and bookkeeping software for independent contractors. LumenPath offers a scheduling and reminder platform used by regional dental clinics, but the directory does not say that it provides medical care itself. Fieldnote creates collaborative mapping tools for environmental researchers. Aster Robotics sells warehouse inspection equipment, while Paper Kite Studio designs educational games for libraries. Each profile includes a short description and a founding city, but none of the entries explicitly identifies a healthcare provider or gives clinical services.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T15:09:51.409Z",
+    "requestId": "req_84108e0c0ce14783a10f6f015d56aee7",
+    "text": "{\"items\":[]}",
+    "toolCalls": []
+  }
+}

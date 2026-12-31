@@ -1,0 +1,60 @@
+{
+  "hash": "a7f4bc719bb5e5e231e4fc8878560fcc612184320127aa0efa394a16ab358409",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about How does Ask.py work, and which named companies are in this text?, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nAsk.py can search the web or use a supplied URL list, scrape pages, and process their text. For answers, it chunks content, saves vectors in DuckDB, retrieves related passages, and sends those passages to a language model. It also has a structured extraction mode that uses a Pydantic schema. The repository's example extraction schema uses fields called name and description. The README demo output mentions Google as the search provider and describes Perplexity as a comparison for the overall workflow, but it does not provide a profile or service description for either. The documentation also mentions Docling and Chonkie as processing components.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T15:09:54.994Z",
+    "requestId": "req_a68f3b3e9e1d4931ba7b325c8c32a409",
+    "text": "{\"items\":[{\"name\":\"Google\",\"description\":\"Search provider mentioned in the README demo output.\"},{\"name\":\"Perplexity\",\"description\":\"Comparison for the overall workflow mentioned in the README.\"},{\"name\":\"Docling\",\"description\":\"Processing component mentioned in the documentation.\"},{\"name\":\"Chonkie\",\"description\":\"Processing component mentioned in the documentation.\"}]}",
+    "toolCalls": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "hash": "3a73fb200c435da6ee05efe7ab8a3d70a3e6671545663eb02742ae3660b44df6",
+  "origin": "generated",
+  "source": {
+    "file": "ask.py",
+    "line": 639
+  },
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are an expert of extract structual information from the document."
+      },
+      {
+        "role": "user",
+        "content": "\nGiven the provided content, if it contains information about generative AI startups, please extract the\nlist of structured data items as defined in the following Pydantic schema:\n\nclass CompanyInfo(BaseModel):\n    name: str\n    description: str\n\nBelow is the provided content:\nA report on generative AI businesses described several products for specialized work. Hyperbound offers a simulated sales roleplay platform that turns ideal-customer-profile descriptions into interactive AI buyers. AI.Fashion provides a creative suite for fashion companies, with tools intended to modernize design and go-to-market processes. Infobot uses large language models to generate news content and says this reduces the cost of producing an article by more than a thousand times. Magic Loops presents itself as a way to automate tasks. The article also discussed investment, changing customer expectations, and competition among startups building applications on top of foundation models.\n"
+      }
+    ],
+    "tools": [],
+    "responseFormat": {
+      "name": "answer",
+      "schema": {
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "description"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "params": {}
+  },
+  "answer": {
+    "answeredBy": "gpt-4o-mini-2024-07-18",
+    "at": "2026-12-31T15:09:51.345Z",
+    "requestId": "req_24edc68b25874bcc8b77287a3c2034dc",
+    "text": "{\"items\":[{\"name\":\"Hyperbound\",\"description\":\"Offers a simulated sales roleplay platform that turns ideal-customer-profile descriptions into interactive AI buyers.\"},{\"name\":\"AI.Fashion\",\"description\":\"Provides a creative suite for fashion companies, with tools intended to modernize design and go-to-market processes.\"},{\"name\":\"Infobot\",\"description\":\"Uses large language models to generate news content, reducing the cost of producing an article by more than a thousand times.\"},{\"name\":\"Magic Loops\",\"description\":\"Presents itself as a way to automate tasks.\"}]}",
+    "toolCalls": []
+  }
+}
